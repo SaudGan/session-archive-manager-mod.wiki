@@ -1,0 +1,1 @@
+MIT licensed · [Repository](https://github.com/SaudGan/session-archive-manager-mod) · ⭐ a star helps others find it
