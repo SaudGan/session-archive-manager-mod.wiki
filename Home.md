@@ -6,11 +6,12 @@ Type **`/sessions`** and see every session you have, archived ones too, grouped 
 
 ## 🚀 Getting started
 - [[Installation]]: add the mod in two commands
-- [[Quick Start]]: your first clean-up in five steps
+- [[Quick Start]]: your first clean-up in six steps
 - [[FAQ]]: quick answers
 
 ## 📘 Documentation
 - [[Features]]: everything the pane can do
+- [[Rename and Sort]]: let Claude suggest names and sections
 - [[Statuses]]: Needs you, Done, Not reviewed
 - [[Remote Control Sessions]]: sessions on claude.ai and your phone
 - [[Auto Mode Permissions]]: let Apply work in auto mode
