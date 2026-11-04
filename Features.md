@@ -7,6 +7,7 @@
 | 🔘 Claude-style switch | **ON** = shown in the sidebar, **OFF** = archived |
 | ✅ One Apply | **Apply (n)** turns orange when n changes are waiting |
 | 🔄 Refresh | Reloads the list; turns orange on hover |
+| ✨ Rename & sort | Claude suggests a clearer name and a section for sessions in no section. See [[Rename and Sort]] |
 | 📁 Sections remembered | A restored session goes back into its section |
 | 🚦 Status colors | See [[Statuses]] |
 | 📱 Remote Control | See [[Remote Control Sessions]] |
