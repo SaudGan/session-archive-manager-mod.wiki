@@ -7,6 +7,7 @@
 
 **📘 Documentation**
 - [[Features]]
+- [[Rename and Sort]]
 - [[Statuses]]
 - [[Remote Control Sessions]]
 - [[Auto Mode Permissions]]
